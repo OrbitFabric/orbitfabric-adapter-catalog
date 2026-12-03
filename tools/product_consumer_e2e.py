@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import copy
 import json
+import os
 import shutil
 import tempfile
 import urllib.request
@@ -18,13 +19,26 @@ from orbitfabric.adapter_manager import (
 )
 from orbitfabric.adapter_manager.errors import ProjectLockError
 from orbitfabric.adapter_manager.models import AdapterSourceCoordinate
-from orbitfabric_github_release_source import GitHubReleaseSource, GitHubReleaseSourceError
+from orbitfabric_github_release_source import (
+    GitHubApiClient,
+    GitHubReleaseSource,
+    GitHubReleaseSourceError,
+)
+
+
+class MetadataAuthenticatedClient(GitHubApiClient):
+    def download(self, url: str) -> bytes:
+        return GitHubApiClient().download(url)
 
 
 class CountingGitHubResolver:
     def __init__(self) -> None:
         self.calls = 0
-        self.source = GitHubReleaseSource()
+        self.source = GitHubReleaseSource(
+            client=MetadataAuthenticatedClient(
+                token=os.environ.get("GH_TOKEN"),
+            ),
+        )
 
     def resolve(self, selection, materialization_root: Path):
         self.calls += 1

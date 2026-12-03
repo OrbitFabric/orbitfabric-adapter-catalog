@@ -98,6 +98,8 @@ jobs:
           python -m pip install --no-deps "git+https://github.com/${ORBITFABRIC_RELEASE_SOURCE_REPOSITORY}.git@${ORBITFABRIC_RELEASE_SOURCE_REF}"
 
       - name: Execute product consumer E2E
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python tools/product_consumer_e2e.py \
             --catalog-url "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/catalog.json" \
