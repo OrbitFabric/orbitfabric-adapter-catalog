@@ -201,6 +201,19 @@
               "release_ref": "v0.1.1"
             }
           ]
+        },
+        {
+          "version": "0.1.2",
+          "release_descriptor_digest": {
+            "algorithm": "sha256",
+            "value": "254d2a7dbc85178f8e6c64da113bf2a5c14f5a96bea1234f72a26a8b3754a7af"
+          },
+          "sources": [
+            {
+              "binding": "github-orbitfabric-openobsw-opensvf",
+              "release_ref": "v0.1.2"
+            }
+          ]
         }
       ]
     }

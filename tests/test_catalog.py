@@ -43,6 +43,9 @@ EXPECTED_RELEASES = {
     ("github.com/OrbitFabric", "orbitfabric", "openobsw-opensvf", "0.1.1"): (
         "de1d4e57e7c81bd08321d1ed25a017933f39d1a0f90831da99d805f1345e4e22"
     ),
+    ("github.com/OrbitFabric", "orbitfabric", "openobsw-opensvf", "0.1.2"): (
+        "254d2a7dbc85178f8e6c64da113bf2a5c14f5a96bea1234f72a26a8b3754a7af"
+    ),
 }
 
 

@@ -1,0 +1,24 @@
+{
+  "kind": "orbitfabric.adapter_project_lock",
+  "lock_version": "0.1-candidate",
+  "adapters": [
+    {
+      "source_coordinate": {
+        "authority": "github.com/OrbitFabric",
+        "publisher": "orbitfabric",
+        "name": "openobsw-opensvf"
+      },
+      "release_version": "0.1.2",
+      "release_descriptor": {
+        "sha256": "254d2a7dbc85178f8e6c64da113bf2a5c14f5a96bea1234f72a26a8b3754a7af"
+      },
+      "artifact": {
+        "id": "python-wheel",
+        "sha256": "020149135c96bc0eb063095dd128d7378cb301b8e1bc7fee81ef76a4af5c0695"
+      },
+      "installation_backend": {
+        "id": "python-wheel-managed-env"
+      }
+    }
+  ]
+}
