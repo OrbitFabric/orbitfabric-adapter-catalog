@@ -1,0 +1,24 @@
+{
+  "kind": "orbitfabric.adapter_project_lock",
+  "lock_version": "0.1-candidate",
+  "adapters": [
+    {
+      "source_coordinate": {
+        "authority": "github.com/OrbitFabric",
+        "publisher": "orbitfabric",
+        "name": "openc3-cosmos"
+      },
+      "release_version": "0.2.2",
+      "release_descriptor": {
+        "sha256": "405b1d034c6026ade7d1a023c0aa58f5d6cfba3118714c703f1e4bcc98d447ca"
+      },
+      "artifact": {
+        "id": "python-wheel",
+        "sha256": "1b34c1fb1d168c28f82990a16048b121abe77f37e4003df2025ea8f1c4c8e107"
+      },
+      "installation_backend": {
+        "id": "python-wheel-managed-env"
+      }
+    }
+  ]
+}
