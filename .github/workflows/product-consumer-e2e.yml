@@ -73,6 +73,10 @@ jobs:
             version: 0.2.1
             lock: e2e/locks/openc3-cosmos-0.2.1.json
           - authority: github.com/OrbitFabric
+            adapter: openc3-cosmos
+            version: 0.2.2
+            lock: e2e/locks/openc3-cosmos-0.2.2.json
+          - authority: github.com/OrbitFabric
             adapter: openobsw-opensvf
             version: 0.1.1
             lock: e2e/locks/openobsw-opensvf-0.1.1.json

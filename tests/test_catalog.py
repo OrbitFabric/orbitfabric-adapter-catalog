@@ -37,6 +37,9 @@ EXPECTED_RELEASES = {
     ("github.com/OrbitFabric", "orbitfabric", "eds-cfs", "0.1.1"): (
         "13175e1b638d91f4c6659f900dbcbad8bf85bdb10021dbfb6ff2de051265febb"
     ),
+    ("github.com/OrbitFabric", "orbitfabric", "openc3-cosmos", "0.2.2"): (
+        "405b1d034c6026ade7d1a023c0aa58f5d6cfba3118714c703f1e4bcc98d447ca"
+    ),
     ("github.com/OrbitFabric", "orbitfabric", "openc3-cosmos", "0.2.1"): (
         "a91e15655a9dfc9ffd7a42d3e94dbbd24be580c6a2bd58b87904e2f985346a97"
     ),

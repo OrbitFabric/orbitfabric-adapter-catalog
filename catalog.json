@@ -78,6 +78,19 @@
               "release_ref": "v0.2.1"
             }
           ]
+        },
+        {
+          "version": "0.2.2",
+          "release_descriptor_digest": {
+            "algorithm": "sha256",
+            "value": "405b1d034c6026ade7d1a023c0aa58f5d6cfba3118714c703f1e4bcc98d447ca"
+          },
+          "sources": [
+            {
+              "binding": "github-orbitfabric-openc3-cosmos",
+              "release_ref": "v0.2.2"
+            }
+          ]
         }
       ]
     },

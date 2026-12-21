@@ -17,7 +17,7 @@ Artifact membership remains owned by each adapter's `adapter-release.json` Relea
 
 ```text
 OpenOBSW/OpenSVF   0.1.0, 0.1.1, 0.1.2
-OpenC3 COSMOS      0.1.0, 0.2.0, 0.2.1
+OpenC3 COSMOS      0.1.0, 0.2.0, 0.2.1, 0.2.2
 F Prime            0.1.1, 0.1.2, 0.1.3
 EDS-cFS            0.1.0, 0.1.1
 ```
